@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ocean Data Explorer Design System - Ocean-inspired theme with deep blues and teals
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Ocean depths - primary blues */
+    --background: 220 25% 98%;
+    --foreground: 220 84% 8%;
+
+    /* Cards with ocean surface feel */
+    --card: 200 30% 98%;
+    --card-foreground: 220 84% 8%;
+
+    /* Popover elements */
+    --popover: 200 30% 98%;
+    --popover-foreground: 220 84% 8%;
+
+    /* Deep ocean primary - main brand color */
+    --primary: 220 70% 15%;
+    --primary-foreground: 200 30% 98%;
+
+    /* Teal secondary - complementary ocean color */
+    --secondary: 185 60% 88%;
+    --secondary-foreground: 220 70% 15%;
+
+    /* Muted ocean tones */
+    --muted: 200 40% 94%;
+    --muted-foreground: 220 35% 45%;
+
+    /* Accent teal for highlights */
+    --accent: 185 84% 75%;
+    --accent-foreground: 220 70% 15%;
+
+    /* Warning/error states */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Borders and inputs with subtle ocean tint */
+    --border: 200 30% 88%;
+    --input: 200 30% 90%;
+    --ring: 185 84% 75%;
+
+    --radius: 0.5rem;
+
+    /* Sidebar ocean theme */
+    --sidebar-background: 220 70% 12%;
+    --sidebar-foreground: 200 30% 95%;
+    --sidebar-primary: 185 84% 75%;
+    --sidebar-primary-foreground: 220 70% 12%;
+    --sidebar-accent: 220 60% 18%;
+    --sidebar-accent-foreground: 200 30% 95%;
+    --sidebar-border: 220 50% 20%;
+    --sidebar-ring: 185 84% 75%;
+
+    /* Ocean gradients */
+    --gradient-ocean-depth: linear-gradient(135deg, hsl(220 70% 15%), hsl(185 84% 75%));
+    --gradient-surface: linear-gradient(180deg, hsl(185 84% 85%), hsl(200 30% 98%));
+    --gradient-deep: linear-gradient(180deg, hsl(220 70% 8%), hsl(220 70% 15%));
+    
+    /* Shadows with ocean tint */
+    --shadow-ocean: 0 10px 30px -10px hsl(220 70% 15% / 0.3);
+    --shadow-float: 0 4px 20px -4px hsl(185 84% 75% / 0.25);
+    
+    /* Animations */
+    --transition-wave: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
